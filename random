@@ -1,0 +1,20 @@
+#include <iostream>
+#include <string>
+#include <random>
+using namespace std;
+
+int main() {
+    random_device rd;
+    
+    mt19937 generator(rd());
+    
+    
+    uniform_int_distribution<int> finn_dice(1,6);
+    
+    for(int i = 0; i < 2; ++i){
+        cout << finn_dice(generator) << "";
+    }
+        cout << std::endl;
+        
+        return 0;
+        }
